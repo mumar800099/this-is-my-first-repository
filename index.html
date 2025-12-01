@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poppins - Learn & Grow</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #fafafa;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            width: 100%;
+            background: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        nav .logo {
+            font-size: 22px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            font-size: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        nav .btn {
+            padding: 8px 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background: #fff;
+            cursor: pointer;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            margin: 70px 0;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .hero p {
+            margin-top: 10px;
+            color: #555;
+        }
+
+        .hero .buttons {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .hero .buttons button {
+            padding: 12px 24px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            background: #fff;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* STATS */
+        .stats {
+            background: #fff;
+            margin: 50px auto;
+            width: 85%;
+            padding: 40px;
+            border-radius: 16px;
+            display: flex;
+            justify-content: space-around;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .stat-box {
+            text-align: center;
+        }
+
+        .stat-box h2 {
+            font-size: 32px;
+            margin-top: 10px;
+        }
+
+        /* FEATURED LESSONS */
+        .featured {
+            width: 85%;
+            margin: 40px auto;
+        }
+
+        .featured h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .lesson-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .lesson-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+            text-align: left;
+        }
+
+        .thumb {
+            width: 100%;
+            height: 120px;
+            background: #eee;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .lesson-card h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .lesson-card p {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .lesson-card button {
+            padding: 10px 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background: #fff;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 60px;
+            padding: 40px;
+            background: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+        }
+
+        footer ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        
+        }
+
+        footer ul li a {
+            text-decoration: none;
+            color: #555;
+        }
+    
+       
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo">🎓 Poppins</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Lessons</a></li>
+            <li><a href="#">Quizzes</a></li>
+            <li><a href="#">Leaderboard</a></li>
+            <li><a href="#">Profile</a></li>
+        </ul>
+
+        <button class="btn">Sign in</button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Master Your Skills with <br> Expert-Led Lessons</h1>
+        <p>Join thousands of learners improving their knowledge every day.</p>
+
+        <div class="buttons">
+            <button>Start Learning Now</button>
+            <button>View Lessons</button>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats">
+        <div class="stat-box">
+            <p>⚡ Lessons Completed</p>
+            <h2>1,234</h2>
+        </div>
+
+        <div class="stat-box">
+            <p>📘 Lessons Done</p>
+            <h2>15</h2>
+        </div>
+
+        <div class="stat-box">
+            <p>🔥 Learning Streak</p>
+            <h2>7</h2>
+        </div>
+    </div>
+
+    <!-- FEATURED LESSONS -->
+    <section class="featured">
+        <h2>Featured Lessons</h2>
+
+        <div class="lesson-grid">
+            <div class="lesson-card">
+                <div class="thumb"></div>
+                <h3>Introduction to Photography</h3>
+                <p>Pergunte dolluce</p>
+                <button>Start Lesson</button>
+            </div>
+
+            <div class="lesson-card">
+                <div class="thumb"></div>
+                <h3>Advanced Coding Techniques</h3>
+                <p>Breauduescice</p>
+                <button>Start Lesson</button>
+            </div>
+
+            <div class="lesson-card">
+                <div class="thumb"></div>
+                <h3>Apberig Hullnge Torents</h3>
+                <p>Body ecoflrion</p>
+                <button>Start Lesson</button>
+            </div>
+
+            <div class="lesson-card">
+                <div class="thumb"></div>
+                <h3>Hobal Ordenitive Peimpre</h3>
+                <p>Hostallia enilon</p>
+                <button>Start Lesson</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="logo">🎓 Poppins — Learn & Grow</div>
+        <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy</a></li>
+        </ul>
+
+        <div>📘 💬 📷 🔗</div>
+    </footer>
+   
+
+</body>
+</html>
